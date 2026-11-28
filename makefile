@@ -18,13 +18,16 @@ else
 endif
 
 install:
-	corepack pnpm@12 install --frozen-lockfile
+	pnpm install --frozen-lockfile
 
 build:
-	corepack pnpm@12 build
+	pnpm build
 
 format:
-	corepack pnpm@12 format
+	pnpm format
 
 serve:
-	corepack pnpm@12 dev
+	pnpm dev
+
+pnpm-version:
+	pnpm --version
